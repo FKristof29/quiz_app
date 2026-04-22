@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "front": "Mi a Virtual DOM?",
+    "back": "A valódi DOM memóriabeli másolata, amit React használ a hatékony frissítéshez."
+  },
+  {
+    "id": 2,
+    "front": "Mi a closure JavaScriptben?",
+    "back": "Egy függvény, amely hozzáfér a külső (szülő) scope változóihoz, még azután is, hogy a szülő függvény lefutott."
+  },
+  {
+    "id": 3,
+    "front": "Mi a különbség a list és tuple között Pythonban?",
+    "back": "A list módosítható (mutable), a tuple nem módosítható (immutable)."
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "category": "JavaScript",
+    "question": "Mi a különbség a '==' és '===' között JavaScriptben?",
+    "options": [
+      "Nincs különbség",
+      "A '===' típust is ellenőriz",
+      "A '==' típust is ellenőriz",
+      "A '===' csak számoknál működik"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 2,
+    "category": "JavaScript",
+    "question": "Mi az output? console.log(typeof null)",
+    "options": ["null", "undefined", "object", "string"],
+    "correct": 2
+  },
+  {
+    "id": 3,
+    "category": "React",
+    "question": "Mire való a useEffect hook?",
+    "options": [
+      "State kezelésre",
+      "Mellékhatások kezelésére (API hívás, feliratkozás)",
+      "Context létrehozásra",
+      "Props validálásra"
+    ],
+    "correct": 1
+  }
+]
